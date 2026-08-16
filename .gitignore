@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .streamlit/secrets.toml
 .env
+
+# Arquivos de aula
+68-Cap02.zip
+68-Cap02/
